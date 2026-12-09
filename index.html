@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .tundra {
+            background-color: yellow !important;
+        }
+        .green {
+            background-color: lightgreen;
+        }
+        td {
+            min-width: 20px;
+        }
+    </style>
+
+    <button onclick="insertion()">Insertion Sort</button>
+    <button onclick="selection()">Selection Sort</button>
+    <button onclick="merge()">Merge Sort</button>
+    <input type="number" id="num" oninput="input()">
+    <script>
+        document.getElementById("num").value = 10
+    </script>
+
+    <table id="table">
+        <tbody>
+            <tr id="row-one"></tr>
+            <tr id="row-two"></tr>
+            <tr id="row-three"></tr>
+        </tbody>
+    </table>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
